@@ -1,19 +1,21 @@
-#AMAÇ
+# AMAÇ
 
-İp scanner uygulamasının amacı piyasanın aksine sağlam ve işini her koşulda iyi yapmak 
-üzere tasarlanmış bir projedir geliştirile bilirdir.
-Düşük bellek tüketimi göz önüne alınmıştır.
+IP scanner uygulamasının amacı; piyasadakilerin aksine sağlam, düşük bellek tüketimine odaklanan ve her koşulda işini iyi yapmak üzere tasarlanmış, geliştirilebilir bir araç sunmaktır.
 
-##Kurulum
+## Kurulum
 
-'''bash
-git clone https://github.com/code-088/IP-SCANNER.git
+```bash
+git clone [https://github.com/code-088/IP-SCANNER.git](https://github.com/code-088/IP-SCANNER.git)
+```
 
-'''bash
+```bash
 cd IP-SCANNER
+```
 
-'''bash
+```bash
 pip install -r requirements.txt
+```
 
-'''bash
+```bash
 python3 IP_GUI.py
+```
